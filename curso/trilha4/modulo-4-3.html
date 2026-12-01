@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-PT" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>4.3 Tools + VisualizaêÂ§êÂ£o | Curso iAmasters OS</title>
@@ -8,7 +9,7 @@
   <script>
     tailwind.config = {
       darkMode: 'class',
-      theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } }
+      theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } }
     }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -28,17 +29,17 @@
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.25); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217,119,6,0.06); }
     html:not(.dark) .bg-amber-900\/30 { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) .bg-amber-900\/40 { background-color: rgba(217,119,6,0.10); }
-    html:not(.dark) .bg-amber-600 { background-color: #92400e; }
+    html:not(.dark) .bg-amber-600 { background-color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500:hover { background-color: #b45309; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
 
     html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
@@ -64,19 +65,47 @@
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(220,38,38,0.06); }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
 
     code { background: rgba(255,255,255,0.05); padding: 0.1em 0.3em; border-radius: 0.25em; font-size: 0.9em; }
     html:not(.dark) code { background: #f3f4f6; color: #1f2937; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -318,7 +347,7 @@
         <ul class="space-y-2 text-neutral-300 text-sm">
           <li><strong>1 ficheiro HTML</strong> com CSS + JS inline (sem CDN exceto Tailwind opcional)</li>
           <li><strong>Mobile-first</strong> ê¢â¬â funciona em ecrêÂ£ 360px</li>
-          <li><strong>Paleta</strong>: dark mode default (slate 900), acento laranja iAmasters (#FACC15), toggle light/dark</li>
+          <li><strong>Paleta</strong>: dark mode default (slate 900), acento laranja iAmasters (#6C67BD), toggle light/dark</li>
           <li><strong>Tipografia</strong>: Inter via Google Fonts (êÂºnica dependêÂªncia externa)</li>
           <li><strong>Tamanho têÂ­pico</strong>: 30-80 KB. Cabe em DM, WhatsApp, email attach.</li>
           <li><strong>Acessibilidade</strong>: contraste AA mêÂ­nimo, headers hierêÂ¡rquicos, labels em forms</li>

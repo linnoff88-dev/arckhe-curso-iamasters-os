@@ -1,21 +1,17 @@
+[![arckhe-curso-iamasters-os — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-iamasters-os/)
+
 # Curso iAmasters OS
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
-
-
-Curso completo sobre o sistema operativo agêÂªntico **iAmasters OS** ê¢â¬â formato ARCKHê AI, em portuguêÂªs.
+Curso completo sobre o sistema operativo agêntico **iAmasters OS** — formato ARCKHÉ AI, em português.
 
 ## Estrutura
 
 - **Landing** (`index.html`)
-- **Trilha 1 ê¢â¬â Fundamentos** (Emerald êÂ· 3 mêÂ³dulos êÂ· ~2h30)
-- **Trilha 2 ê¢â¬â Skills Curadas** (Blue êÂ· 3 mêÂ³dulos êÂ· ~3h)
-- **Trilha 3 ê¢â¬â OperaêÂ§êÂ£o** (Purple êÂ· 3 mêÂ³dulos êÂ· ~2h30)
+- **Trilha 1 — Fundamentos** (Emerald · 3 módulos · ~2h30)
+- **Trilha 2 — Skills Curadas** (Blue · 3 módulos · ~3h)
+- **Trilha 3 — Operação** (Purple · 3 módulos · ~2h30)
 
-Total: **9 mêÂ³dulos êÂ· 54 têÂ³picos êÂ· ~8h**
+Total: **9 módulos · 54 tópicos · ~8h**
 
 ## Publicar com GitHub Pages
 
@@ -36,35 +32,35 @@ gh repo edit --enable-pages
 ```
 
 Ou via web:
-1. Vai a `https://github.com/<teu-user>/curso-iamasters-os/settings/pages`
+1. Vai a `https://github.com/<teu-user>/arckhe-curso-iamasters-os/settings/pages`
 2. **Source**: GitHub Actions
-3. O workflow `.github/workflows/deploy.yml` jêÂ¡ estêÂ¡ configurado.
+3. O workflow `.github/workflows/deploy.yml` já está configurado.
 
 ### 3. Aceder ao site
 
-ApêÂ³s o primeiro push o site estêÂ¡ em:
+Após o primeiro push o site está em:
 ```
-https://<teu-user>.github.io/curso-iamasters-os/
+https://<teu-user>.github.io/arckhe-curso-iamasters-os/
 ```
 
 O deploy demora ~1-2 min. Estado em `Actions` no GitHub.
 
-## Atualizar conteêÂºdo
+## Atualizar conteúdo
 
 Qualquer push para `main` re-deploya automaticamente.
 
 ```bash
-# Editar conteêÂºdo
+# Editar conteúdo
 git add .
 git commit -m "docs: update module 1.2"
 git push
-# ê¢â â Workflow corre automaticamente
-# ê¢â â Site atualizado em ~90s
+# ↓ Workflow corre automaticamente
+# ↓ Site atualizado em ~90s
 ```
 
 ## Desenvolvimento local
 
-NêÂ£o precisa de build. Abre `index.html` no browser:
+Não precisa de build. Abre `index.html` no browser:
 
 ```bash
 # macOS
@@ -75,29 +71,22 @@ xdg-open index.html
 
 # Ou servidor simples
 python3 -m http.server 8000
-# ê¢â â http://localhost:8000
+# → http://localhost:8000
 ```
 
 ## Formato
 
-Seguindo padrêÂ£o **ARCKHê AI**:
+Seguindo padrão **ARCKHÉ AI**:
 - Tailwind CDN, sem build
 - Dark/light mode toggle
-- 3 secêÂ§êÂµes por têÂ³pico (O que êÂ© / Por que aprender / Conceitos-chave)
-- NavegaêÂ§êÂ£o rêÂ¡pida em cada trilha
-- Modal + pêÂ¡gina completa por mêÂ³dulo
+- 3 secções por tópico (O que é / Por que aprender / Conceitos-chave)
+- Navegação rápida em cada trilha
+- Modal + página completa por módulo
 
 ## Repo do sistema
 
-VersêÂ£o PT-PT do iAmasters OS (a que este curso ensina): [linnoff88-dev/iamasters-os](https://github.com/linnoff88-dev/iamasters-os).
+Versão PT-PT do iAmasters OS (a que este curso ensina): [linnoff88-dev/iamasters-os](https://github.com/linnoff88-dev/iamasters-os).
 
-Curso por [ARCKHê AI](https://ARCKHê AI).
+Curso por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-iamasters-os).
 
-LicenêÂ§a: MIT.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Licença: MIT.

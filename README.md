@@ -85,7 +85,7 @@ Seguindo padrão **ARCKHÉ AI**:
 
 ## Repo do sistema
 
-Versão PT-PT do iAmasters OS (a que este curso ensina): [linnoff88-dev/iamasters-os](https://github.com/linnoff88-dev/iamasters-os).
+Versão PT-PT do iAmasters OS (a que este curso ensina): [linnoff88-dev/iamasters-os](https://github.com/linnoff88-dev/arckhe-iamasters-os).
 
 Curso por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-iamasters-os).
 
